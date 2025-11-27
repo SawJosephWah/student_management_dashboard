@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | School Management</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>Admin Panel</h3>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="studentPage.html">Students</a></li>
+                    <li><a href="course.html">Courses</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="index.html" class="logout-button">Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Dashboard Overview</h1>
+            </header>
+
+            <section class="stat-cards">
+                <div class="card stat-card total-students">
+                    <h3>Total Students</h3>
+                    <p class="stat-number">2,450</p>
+                </div>
+                <div class="card stat-card total-courses">
+                    <h3>Active Courses</h3>
+                    <p class="stat-number">45</p>
+                </div>
+                <div class="card stat-card total-payments">
+                    <h3>Total Payments</h3>
+                    <p class="stat-number">$125K</p>
+                </div>
+            </section>
+
+            <section class="main-grid">
+
+                <div class="card top-performers">
+                    <h3>Top Performers</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Student Name</th>
+                                <th>Grade (%)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Aisha Khan</td>
+                                <td>98.5%</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Ben Carter</td>
+                                <td>97.2%</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Chloe Lee</td>
+                                <td>96.8%</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>David Chen</td>
+                                <td>95.1%</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>Eva Gomez</td>
+                                <td>94.7%</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>Finn O'Neil</td>
+                                <td>94.0%</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>Grace Hall</td>
+                                <td>93.5%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="side-panel">
+
+                    <div class="card notice-board">
+                        <h3>Notice Board</h3>
+                        <ul>
+                            <li>Exam schedule released on Friday.</li>
+                            <li>Staff meeting rescheduled to 3 PM.</li>
+                            <li>Library closed for maintenance Monday.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card event-calendar">
+                        <h3>Upcoming Events</h3>
+                        <div class="calendar-mockup">
+                            <p>Dec 5: Parent-Teacher Day</p>
+                            <p>Dec 15: Winter Break Begins</p>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>

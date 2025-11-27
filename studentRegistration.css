@@ -1,0 +1,94 @@
+/* ... (Keep ALL existing dashboard styles) ... */
+
+/* ================================================= */
+/* --- Registration Form Styles --- */
+/* ================================================= */
+
+.registration-form-container {
+    max-width: 800px;
+    /* Wider container for the form */
+    margin: 0 auto;
+}
+
+.student-form fieldset,
+.course-form fieldset {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.student-form legend,
+.course-form legend {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #007bff;
+    padding: 0 10px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.form-row .input-group {
+    flex: 1;
+    /* Makes inputs take equal space */
+}
+
+/* Re-use existing input-group styles for labels and inputs */
+.student-form .input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #555;
+}
+
+.student-form .input-group input,
+.student-form .input-group select,
+.student-form .input-group textarea,
+.course-form .input-group input,
+.course-form .input-group select,
+.course-form .input-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.form-actions .login-button {
+    /* Re-using primary button style */
+    width: auto;
+    padding: 10px 20px;
+}
+
+.cancel-button {
+    display: inline-block;
+    background-color: #95a5a6;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+.cancel-button:hover {
+    background-color: #7f8c8d;
+}
+
+/* Mobile responsiveness for forms */
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}

@@ -1,0 +1,131 @@
+/* ... (Keep ALL existing styles for body, .dashboard-wrapper, .sidebar, .main-content, and .card) ... */
+
+/* ================================================= */
+/* --- Data Table & Pagination Styles --- */
+/* ================================================= */
+
+.data-table-container {
+    padding: 20px;
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.table-header h3 {
+    margin: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.add-button {
+    background-color: #2ecc71;
+    /* Green color for positive action */
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.2s;
+}
+
+.add-button:hover {
+    background-color: #27ae60;
+}
+
+/* Table Styling (General) */
+.data-table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    margin-bottom: 15px;
+    font-size: 0.95em;
+}
+
+.data-table-container th,
+.data-table-container td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.data-table-container thead th {
+    background-color: #e9ecef;
+    color: #2c3e50;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.data-table-container tbody tr:hover {
+    background-color: #fafafa;
+}
+
+/* Status cell styling (for readability) */
+.data-table-container td:last-child {
+    font-weight: bold;
+}
+
+/* --- Pagination Styles --- */
+.pagination-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.pagination-footer span {
+    font-size: 0.9em;
+    color: #7f8c8d;
+}
+
+.pagination-controls {
+    display: flex;
+    gap: 5px;
+}
+
+.page-link {
+    text-decoration: none;
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: #007bff;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.page-link:hover:not(.active):not(.disabled) {
+    background-color: #f0f8ff;
+    border-color: #007bff;
+}
+
+.page-link.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.page-link.disabled {
+    color: #ccc;
+    cursor: not-allowed;
+    background-color: #f7f7f7;
+}
+
+/* --- Responsive Adjustments (Optional but Recommended) --- */
+@media (max-width: 900px) {
+    .data-table-container table {
+        /* Makes table horizontally scrollable on small screens */
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .pagination-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}

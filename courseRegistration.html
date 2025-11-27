@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration | School Management</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="studentPage.css">
+    <link rel="stylesheet" href="studentRegistration.css">
+</head>
+
+<body>
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>Admin Panel</h3>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="studentPage.html">Students</a></li>
+                    <li class="active"><a href="course.html">Courses</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html" class="logout-button">Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h1>New Course Creation</h1>
+                <p>Fill out the details below to add a new course to the catalog.</p>
+            </header>
+
+            <section class="card registration-form-container">
+                <h3>Course Details</h3>
+                <form class="course-form">
+
+                    <fieldset>
+                        <legend>Course Identification</legend>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="courseName">Course Name</label>
+                                <input type="text" id="courseName" name="courseName"
+                                    placeholder="e.g., Advanced Placement Calculus" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="courseID">Course ID (Code)</label>
+                                <input type="text" id="courseID" name="courseID" placeholder="e.g., MA401" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label for="description">Course Description</label>
+                            <textarea id="description" name="description" rows="4" required></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Scheduling & Enrollment</legend>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="faculty">Assigned Faculty</label>
+                                <select id="faculty" name="faculty" required>
+                                    <option value="">Select Faculty</option>
+                                    <option value="smith">Dr. Smith</option>
+                                    <option value="lee">Prof. Lee</option>
+                                    <option value="jones">Dr. Jones</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label for="credits">Credits</label>
+                                <input type="number" id="credits" name="credits" min="1" max="5" value="3" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="maxEnrollment">Max Enrollment</label>
+                                <input type="number" id="maxEnrollment" name="maxEnrollment" min="10" value="40"
+                                    required>
+                            </div>
+                            <div class="input-group">
+                                <label for="schedule">Schedule Days</label>
+                                <input type="text" id="schedule" name="schedule"
+                                    placeholder="e.g., Mon, Wed, Fri (8:00 AM)">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-actions">
+                        <div>
+                            <a href="course.html" class="cancel-button">Cancel</a>
+                            <button type="submit" class="login-button">Save Course</button>
+                        </div>
+                    </div>
+                </form>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
