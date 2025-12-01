@@ -1,4 +1,3 @@
-
 /* ... (Existing input-group, button, and forgot-password styles remain unchanged) ... */
 
 
@@ -10,6 +9,11 @@
     display: flex;
     width: 100%;
     min-height: 100vh;
+}
+
+/* mobile nav */
+.mobile-nav {
+    display: none;
 }
 
 /* --- Sidebar Styling --- */
@@ -25,7 +29,7 @@
     /* Pushes logout to the bottom */
 }
 
-.sidebar-nav{
+.sidebar-nav {
     margin-top: 20px;
 }
 
@@ -33,6 +37,13 @@
     text-align: center;
     margin-bottom: 30px;
     padding: 0 20px;
+}
+
+.sidebar-header #menu-toggle-button {
+    display: none;
+    background-color: transparent;
+    border: none;
+    color: white;
 }
 
 .sidebar-header h3 {
@@ -68,7 +79,7 @@
 }
 
 .sidebar-footer {
-    margin-top: auto; 
+    margin-top: auto;
     padding: 20px;
     text-align: center;
     border-top: 1px solid #34495e;
@@ -215,4 +226,55 @@
 .notice-board li:last-child,
 .calendar-mockup p:last-child {
     border-bottom: none;
+}
+
+
+
+
+@media (max-width: 600px) {
+    .sidebar {
+        position: fixed;
+        width: 100%;
+        top: 0;
+        bottom: 0;
+        margin-left: -100%;
+        transition: all 0.3s ease-out;
+    }
+
+    .sidebar-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .sidebar-header #menu-toggle-button {
+        display: block;
+    }
+
+    .sidebar-show {
+        margin-left: 0;
+    }
+
+    .stat-cards {
+        flex-direction: column;
+    }
+
+    .main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mobile-nav {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0px;
+        display: hidden;
+    }
+
+    #menu-toggle-button {
+        font-size: 30px;
+    }
+
+    .main-content {
+        max-width: 86%;
+    }
 }

@@ -12,9 +12,13 @@
 
 <body>
     <div class="dashboard-wrapper">
-        <aside class="sidebar">
+        <aside class="sidebar" id="sidebar">
             <div class="sidebar-header">
                 <h3>Admin Panel</h3>
+                <button id="menu-toggle-button" onclick="toggleSidebar()"
+                    class="text-gray-800 text-3xl p-2 rounded-lg hover:bg-gray-100 transition duration-150 focus:outline-none">
+                    &times; <!-- The cross icon -->
+                </button>
             </div>
             <nav class="sidebar-nav">
                 <ul>
@@ -29,6 +33,15 @@
         </aside>
 
         <main class="main-content">
+            <!-- for mobile -->
+            <div class="mobile-nav">
+                <div></div>
+                <button id="menu-toggle-button" onclick="toggleSidebar()"
+                    class="text-gray-800 text-3xl p-2 rounded-lg hover:bg-gray-100 transition duration-150 focus:outline-none">
+                    &#9776; <!-- The 3-bar icon -->
+                </button>
+            </div>
+
             <header class="main-header">
                 <h1>New Student Registration</h1>
                 <p>Please fill out the form below to register a new student.</p>
@@ -127,6 +140,9 @@
             </section>
         </main>
     </div>
+
+
+    <script src="script.js"></script>
 </body>
 
 </html>

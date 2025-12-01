@@ -12,9 +12,13 @@
 
 <body>
     <div class="dashboard-wrapper">
-        <aside class="sidebar">
+        <aside class="sidebar" id="sidebar">
             <div class="sidebar-header">
                 <h3>Admin Panel</h3>
+                <button id="menu-toggle-button" onclick="toggleSidebar()"
+                    class="text-gray-800 text-3xl p-2 rounded-lg hover:bg-gray-100 transition duration-150 focus:outline-none">
+                    &times; <!-- The cross icon -->
+                </button>
             </div>
             <nav class="sidebar-nav">
                 <ul>
@@ -29,6 +33,16 @@
         </aside>
 
         <main class="main-content">
+            <!-- for mobile -->
+            <div class="mobile-nav">
+                <div></div>
+                <button id="menu-toggle-button" onclick="toggleSidebar()"
+                    class="text-gray-800 text-3xl p-2 rounded-lg hover:bg-gray-100 transition duration-150 focus:outline-none">
+                    &#9776; <!-- The 3-bar icon -->
+                </button>
+            </div>
+
+
             <header class="main-header">
                 <h1>Course Management</h1>
                 <p>List of all active courses, their faculty, and enrollment counts.</p>
@@ -39,85 +53,87 @@
                     <h3>Course Catalog (Page 1)</h3>
                     <a href="courseRegistration.html" class="add-button">+ Add New Course</a>
                 </div>
+                <div style="overflow-x:auto;">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Course ID</th>
+                                <th>Course Name</th>
+                                <th>Faculty</th>
+                                <th>Enrollment</th>
+                                <th>Credits</th>
+                                <th>Schedule</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>CS101</td>
+                                <td>Introduction to Programming</td>
+                                <td>Dr. Smith</td>
+                                <td>120</td>
+                                <td>3</td>
+                                <td>Mon/Wed/Fri</td>
+                            </tr>
+                            <tr>
+                                <td>MA205</td>
+                                <td>Advanced Calculus</td>
+                                <td>Prof. Lee</td>
+                                <td>45</td>
+                                <td>4</td>
+                                <td>Tue/Thu</td>
+                            </tr>
+                            <tr>
+                                <td>HI300</td>
+                                <td>World History: Post-War</td>
+                                <td>Dr. Jones</td>
+                                <td>78</td>
+                                <td>3</td>
+                                <td>Mon/Wed</td>
+                            </tr>
+                            <tr>
+                                <td>EN101</td>
+                                <td>English Literature Basics</td>
+                                <td>Ms. Green</td>
+                                <td>150</td>
+                                <td>3</td>
+                                <td>Tue/Thu/Fri</td>
+                            </tr>
+                            <tr>
+                                <td>PH401</td>
+                                <td>Quantum Physics</td>
+                                <td>Dr. Patel</td>
+                                <td>22</td>
+                                <td>5</td>
+                                <td>Mon/Thu</td>
+                            </tr>
+                            <tr>
+                                <td>AR110</td>
+                                <td>Digital Art & Design</td>
+                                <td>Mr. Brown</td>
+                                <td>90</td>
+                                <td>2</td>
+                                <td>Wed/Fri</td>
+                            </tr>
+                            <tr>
+                                <td>BI201</td>
+                                <td>Cellular Biology</td>
+                                <td>Prof. King</td>
+                                <td>65</td>
+                                <td>4</td>
+                                <td>Tue/Fri</td>
+                            </tr>
+                            <tr>
+                                <td>EC305</td>
+                                <td>Microeconomics</td>
+                                <td>Dr. Evans</td>
+                                <td>55</td>
+                                <td>3</td>
+                                <td>Mon/Wed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
 
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Course ID</th>
-                            <th>Course Name</th>
-                            <th>Faculty</th>
-                            <th>Enrollment</th>
-                            <th>Credits</th>
-                            <th>Schedule</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>CS101</td>
-                            <td>Introduction to Programming</td>
-                            <td>Dr. Smith</td>
-                            <td>120</td>
-                            <td>3</td>
-                            <td>Mon/Wed/Fri</td>
-                        </tr>
-                        <tr>
-                            <td>MA205</td>
-                            <td>Advanced Calculus</td>
-                            <td>Prof. Lee</td>
-                            <td>45</td>
-                            <td>4</td>
-                            <td>Tue/Thu</td>
-                        </tr>
-                        <tr>
-                            <td>HI300</td>
-                            <td>World History: Post-War</td>
-                            <td>Dr. Jones</td>
-                            <td>78</td>
-                            <td>3</td>
-                            <td>Mon/Wed</td>
-                        </tr>
-                        <tr>
-                            <td>EN101</td>
-                            <td>English Literature Basics</td>
-                            <td>Ms. Green</td>
-                            <td>150</td>
-                            <td>3</td>
-                            <td>Tue/Thu/Fri</td>
-                        </tr>
-                        <tr>
-                            <td>PH401</td>
-                            <td>Quantum Physics</td>
-                            <td>Dr. Patel</td>
-                            <td>22</td>
-                            <td>5</td>
-                            <td>Mon/Thu</td>
-                        </tr>
-                        <tr>
-                            <td>AR110</td>
-                            <td>Digital Art & Design</td>
-                            <td>Mr. Brown</td>
-                            <td>90</td>
-                            <td>2</td>
-                            <td>Wed/Fri</td>
-                        </tr>
-                        <tr>
-                            <td>BI201</td>
-                            <td>Cellular Biology</td>
-                            <td>Prof. King</td>
-                            <td>65</td>
-                            <td>4</td>
-                            <td>Tue/Fri</td>
-                        </tr>
-                        <tr>
-                            <td>EC305</td>
-                            <td>Microeconomics</td>
-                            <td>Dr. Evans</td>
-                            <td>55</td>
-                            <td>3</td>
-                            <td>Mon/Wed</td>
-                        </tr>
-                    </tbody>
-                </table>
 
                 <div class="pagination-footer">
                     <span>Showing 1 to 8 of 50 results</span>
@@ -132,6 +148,8 @@
             </section>
         </main>
     </div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>

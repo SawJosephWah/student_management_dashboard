@@ -12,9 +12,13 @@
 
 <body>
     <div class="dashboard-wrapper">
-        <aside class="sidebar">
+        <aside class="sidebar" id="sidebar">
             <div class="sidebar-header">
                 <h3>Admin Panel</h3>
+                <button id="menu-toggle-button" onclick="toggleSidebar()"
+                    class="text-gray-800 text-3xl p-2 rounded-lg hover:bg-gray-100 transition duration-150 focus:outline-none">
+                    &times; <!-- The cross icon -->
+                </button>
             </div>
 
             <nav class="sidebar-nav">
@@ -31,6 +35,14 @@
         </aside>
 
         <main class="main-content">
+            <!-- for mobile -->
+            <div class="mobile-nav">
+                <div></div>
+                <button id="menu-toggle-button" onclick="toggleSidebar()"
+                    class="text-gray-800 text-3xl p-2 rounded-lg hover:bg-gray-100 transition duration-150 focus:outline-none">
+                    &#9776; <!-- The 3-bar icon -->
+                </button>
+            </div>
             <header class="main-header">
                 <h1>Student Management</h1>
                 <p>List of all currently enrolled students.</p>
@@ -42,76 +54,80 @@
                     <a href="studentRegistration.html" class="add-button">+ Add New Student</a>
                 </div>
 
-                <table>
-                    <thead>
-                        <tr>
-                            <th>ID</th>
-                            <th>Name</th>
-                            <th>Email</th>
-                            <th>Grade</th>
-                            <th>Course Count</th>
-                            <th>Status</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>S1001</td>
-                            <td>Alice Johnson</td>
-                            <td>alice.j@school.edu</td>
-                            <td>10th</td>
-                            <td>5</td>
-                            <td>Active</td>
-                        </tr>
-                        <tr>
-                            <td>S1002</td>
-                            <td>Bob Williams</td>
-                            <td>bob.w@school.edu</td>
-                            <td>11th</td>
-                            <td>4</td>
-                            <td>Active</td>
-                        </tr>
-                        <tr>
-                            <td>S1003</td>
-                            <td>Charlie Brown</td>
-                            <td>charlie.b@school.edu</td>
-                            <td>9th</td>
-                            <td>6</td>
-                            <td>Active</td>
-                        </tr>
-                        <tr>
-                            <td>S1004</td>
-                            <td>Diana Prince</td>
-                            <td>diana.p@school.edu</td>
-                            <td>12th</td>
-                            <td>3</td>
-                            <td>Active</td>
-                        </tr>
-                        <tr>
-                            <td>S1005</td>
-                            <td>Ethan Hunt</td>
-                            <td>e.hunt@school.edu</td>
-                            <td>10th</td>
-                            <td>5</td>
-                            <td>Active</td>
-                        </tr>
-                        <tr>
-                            <td>S1006</td>
-                            <td>Fiona Glenanne</td>
-                            <td>fiona.g@school.edu</td>
-                            <td>11th</td>
-                            <td>4</td>
-                            <td>Active</td>
-                        </tr>
-                        <tr>
-                            <td>S1007</td>
-                            <td>George Miller</td>
-                            <td>george.m@school.edu</td>
-                            <td>9th</td>
-                            <td>6</td>
-                            <td>Inactive</td>
-                        </tr>
-                    </tbody>
-                </table>
+                <div style="overflow-x: auto;">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Grade</th>
+                                <th>Course Count</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>S1001</td>
+                                <td>Alice Johnson</td>
+                                <td>alice.j@school.edu</td>
+                                <td>10th</td>
+                                <td>5</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>S1002</td>
+                                <td>Bob Williams</td>
+                                <td>bob.w@school.edu</td>
+                                <td>11th</td>
+                                <td>4</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>S1003</td>
+                                <td>Charlie Brown</td>
+                                <td>charlie.b@school.edu</td>
+                                <td>9th</td>
+                                <td>6</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>S1004</td>
+                                <td>Diana Prince</td>
+                                <td>diana.p@school.edu</td>
+                                <td>12th</td>
+                                <td>3</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>S1005</td>
+                                <td>Ethan Hunt</td>
+                                <td>e.hunt@school.edu</td>
+                                <td>10th</td>
+                                <td>5</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>S1006</td>
+                                <td>Fiona Glenanne</td>
+                                <td>fiona.g@school.edu</td>
+                                <td>11th</td>
+                                <td>4</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>S1007</td>
+                                <td>George Miller</td>
+                                <td>george.m@school.edu</td>
+                                <td>9th</td>
+                                <td>6</td>
+                                <td>Inactive</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+
 
                 <div class="pagination-footer">
                     <span>Showing 1 to 10 of 120 results</span>
@@ -124,8 +140,13 @@
                     </div>
                 </div>
             </section>
+
+
+
         </main>
     </div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>

@@ -114,8 +114,13 @@
     background-color: #f7f7f7;
 }
 
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
 /* --- Responsive Adjustments (Optional but Recommended) --- */
-@media (max-width: 900px) {
+@media (max-width: 600px) {
     .data-table-container table {
         /* Makes table horizontally scrollable on small screens */
         display: block;
